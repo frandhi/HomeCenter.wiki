@@ -4,4 +4,7 @@ Pistes à étudier :
 * easygui
 * tkinker
 * pygame
+* kivy
+* PyQt / PySide
 
+1er choix : kivy
